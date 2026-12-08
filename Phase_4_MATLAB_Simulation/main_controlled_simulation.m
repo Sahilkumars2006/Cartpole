@@ -4,7 +4,7 @@
 
 clear;
 clc;
-close all;
+close all
 
 fprintf('\n============================================\n');
 fprintf(' CONTROLLED INVERTED SPHERICAL PENDULUM\n');

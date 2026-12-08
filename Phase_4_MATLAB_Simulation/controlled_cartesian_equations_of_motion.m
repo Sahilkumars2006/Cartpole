@@ -1,4 +1,3 @@
-
 function [dz, controlForce] = ...
     controlled_cartesian_equations_of_motion(~, z, p, K)
 

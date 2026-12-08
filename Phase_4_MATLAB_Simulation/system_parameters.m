@@ -21,10 +21,10 @@ p.x0 = 0.0;
 p.y0 = 0.0;
 
 % Small initial inclination from upward vertical
-p.theta0 = deg2rad(5);
+p.theta0 = deg2rad(0);
 
 % Initial azimuth
-p.phi0 = deg2rad(30);
+p.phi0 = deg2rad(0);
 
 %% Initial velocities
 

@@ -1,0 +1,14 @@
+UPRIGHT EQUILIBRIUM VERIFICATION
+============================================
+
+Simulation duration: 15.000000 s
+Maximum state deviation: 0.000000000000e+00
+Maximum cart displacement: 0.000000000000e+00 m
+Maximum bob horizontal displacement: 0.000000000000e+00 m
+Maximum inclination: 0.000000000000e+00 degrees
+Maximum |Fx|: 0.000000000000e+00 N
+Maximum |Fy|: 0.000000000000e+00 N
+Maximum rod length error: 0.000000000000e+00 m
+Simulation completed: true
+Equilibrium preserved: true
+Rod constraint satisfied: true
